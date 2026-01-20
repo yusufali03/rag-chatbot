@@ -4,7 +4,6 @@
 ```
 Bash
 git clone <your-repo-link>
-cd QurulishVazirlikTask
 ```
 ### Setup Virtual Environment:
 
