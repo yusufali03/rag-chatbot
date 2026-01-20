@@ -1,0 +1,20 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Environment Variables (IMPORTANT: Never upload your API keys)
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+chroma_db/
+
+# OS files
+.DS_Store
+Thumbs.db
